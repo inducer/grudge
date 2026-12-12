@@ -644,7 +644,7 @@ def get_rectangular_cavity_mode(
         actx: ArrayContext,
         nodes: Vector,
         t: float,
-        E_0: ArrayOrArithContainerOrScalar,  # ruff:ignore[invalid-argument-name]
+        E_0: ArrayOrArithContainerOrScalar,  # ruff:ignore[non-lowercase-parameter-name]
         mode_indices: Sequence[int]) -> Vector:
     """A rectangular TM cavity mode for a rectangle / cube
     with one corner at the origin and the other at :math:`(1, 1[, 1])`.
