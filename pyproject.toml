@@ -88,13 +88,13 @@ extend-select = [
 ]
 extend-ignore = [
     "C90",  # McCabe complexity
-    "multiple-spaces-before-operator",
     "missing-whitespace-around-arithmetic-operator",
-    "multiple-spaces-after-comma",
-    "tab-after-comma",
     "module-import-not-at-top-of-file",
+    "multiple-spaces-after-comma",
+    "multiple-spaces-before-operator",
     "non-empty-init-module",
-    "pytest-parameter-with-default-argument",
+    "pytest-parameter-with-default-value",
+    "tab-after-comma",
 ]
 
 [tool.ruff.lint.flake8-quotes]
@@ -120,9 +120,9 @@ lines-after-imports = 2
 required-imports = ["from __future__ import annotations"]
 
 [tool.ruff.lint.per-file-ignores]
-"doc/conf.py" = ["missing-required-import", "exec-builtin", "call-datetime-today"]
+"doc/conf.py" = ["missing-required-import", "exec", "call-datetime-today"]
 "examples/*.py" = ["missing-required-import"]
-"test/test_*.py" = ["exec-builtin"]
+"test/test_*.py" = ["exec"]
 
 [tool.typos.default]
 extend-ignore-re = [
